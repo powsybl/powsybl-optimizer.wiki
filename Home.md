@@ -10,7 +10,7 @@ Please visit [[our documentation website|https://www.powsybl.org/pages/documenta
 
 # Migration guides
 Please find bellow the latest migration guides
-  - [powsybl-optimizer 0.12.0](Migration guide v0.12.0) (next release)
+  - [powsybl-optimizer 0.12.0](Migration-guide-v0.12.0) (next release)
 
 
 
