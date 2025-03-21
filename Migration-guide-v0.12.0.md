@@ -9,4 +9,11 @@ When creating a new `ReportNode` root, the i18n bundles should be loaded. You ca
 * Use the new ReportNode.newRootReportNode().withResourceBundles(String... bundleBaseNames) method, if you want to use specific bundles,
 * Or call ReportNode.newRootReportNode().withAllResourceBundlesFromClasspath(), if you want to use all the bundles present in your classpath.
 
+You also need to add a new dependency in your pom : 
+
+`        <dependency>`  
+            `<groupId>com.powsybl</groupId>`  
+            `<artifactId>powsybl-optimizer-commons</artifactId>`  
+`        </dependency>`  
+
 Finally, translation into french is expected - please request for help if needed!
