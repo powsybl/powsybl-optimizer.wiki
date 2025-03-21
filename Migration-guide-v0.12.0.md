@@ -12,8 +12,8 @@ When creating a new `ReportNode` root, the i18n bundles should be loaded. You ca
 You also need to add a new dependency in your pom : 
 
 `        <dependency>`  
-            `<groupId>com.powsybl</groupId>`  
-            `<artifactId>powsybl-optimizer-commons</artifactId>`  
+`            <groupId>com.powsybl</groupId>`  
+`            <artifactId>powsybl-optimizer-commons</artifactId>`  
 `        </dependency>`  
 
 Finally, translation into french is expected - please request for help if needed!
