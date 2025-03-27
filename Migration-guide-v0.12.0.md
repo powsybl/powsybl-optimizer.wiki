@@ -10,7 +10,7 @@ For all users, when creating a new `ReportNode` root, the i18n bundles should be
 
 <br/>
 
-You also need to add a new dependency in your pom:
+Users also need to add a new dependency in their pom:
 ```xml
 <dependency>
     <groupId>com.powsybl</groupId>
