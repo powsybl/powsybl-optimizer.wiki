@@ -33,3 +33,4 @@
 
 - Addition of discrete control for shunts/transformers in ACOPF. Same for line opening.
 - Optimization of ACOPF via a workflow splitted into several optimizations.
+- Improve handling of HVDC lines converter stations in OpenReac optimization: consider issue [#97](https://github.com/powsybl/powsybl-optimizer/issues/97) (closed for now as there were no feedbacks from users at the moment)
