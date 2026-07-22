@@ -8,7 +8,6 @@
 - MIN_GENERATION: ...  
 - Clarification of PQ vs PV buses. The status voltageRegulationOn is not used by the optimizer part. But we give to the simualtor a list of generators with constant targetQ.  
 - Clarify management of generator with P = 0.
-- Log management.  
 - AMPL Outputs written in JSON.
 - Transfer some of the blocks in Java (in particular Connex Component calculation and DCOPF).
 - Hexagonal reactive power bounds for generators.
@@ -20,7 +19,6 @@
 - Add unit test with a voltage level with a missing high or low voltage limit.
 - Correct the per unitage of lines connecting two different nominal voltages in AMPL export.
 - Generator with P = 0:
-- Reporter
 - List of generators with constant targetQ and targetV.
 - Idea: AMPL starter.  
 
