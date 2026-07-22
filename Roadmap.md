@@ -34,3 +34,4 @@
 - Addition of discrete control for shunts/transformers in ACOPF. Same for line opening.
 - Optimization of ACOPF via a workflow splitted into several optimizations.
 - Improve handling of HVDC lines converter stations in OpenReac optimization: consider issue [#97](https://github.com/powsybl/powsybl-optimizer/issues/97) (closed for now as there were no feedbacks from users at the moment)
+- Move DCOPF in AMPL to DC initialization in Java: consider [PR #79](https://github.com/powsybl/powsybl-optimizer/pull/79). The PR is closed for now since there is no plan to work on it in the near future. At the moment (July 2026), we make stability for users our first choice.
