@@ -5,12 +5,15 @@
 Welcome to the powsybl-optimizer wiki!
 
 # Getting started - Documentation
-Please visit [[our documentation website|https://www.powsybl.org/pages/documentation/]] to get started.
+Please visit [[our documentation website|https://powsybl.readthedocs.io/projects/powsybl-optimizer/en/stable/]] to get started.
 
 
 # Migration guides
-Please find bellow the latest migration guides
+Please find below the latest migration guides
   - [powsybl-optimizer 0.12.0](Migration-guide-v0.12.0) (next release)
+
+# Roadmap
+The roadmap on powsybl-optimizer is available [here](Roadmap)
 
 
 
