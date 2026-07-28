@@ -14,17 +14,10 @@
 
 # Java 
 - Connectivity computation could be transferred in Java.
-- Maximum slack reactive total amount by bus of '500MVar' should be configurable.
 - Add unit test with a voltage level with a missing high or low voltage limit.
-- Correct the per unitage of lines connecting two different nominal voltages in AMPL export.
-- Generator with P = 0:
-- List of generators with constant targetQ and targetV.
-- Idea: AMPL starter.  
+- Generator with P = 0: at the moment, no way to know if a group behaves as a condenser
 
-````
-# Units up and generating:
-# Warning: units with Ptarget=0 are considered as out of order
-````
+
 
 # Exploratory
 
