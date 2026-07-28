@@ -13,7 +13,6 @@
 - Hexagonal reactive power bounds for generators.
 
 # Java 
-- Are we resilient to a lack of high and low voltage limit on a voltage level? No, to be fixed in Java code.
 - Connectivity computation could be transferred in Java.
 - Maximum slack reactive total amount by bus of '500MVar' should be configurable.
 - Add unit test with a voltage level with a missing high or low voltage limit.
