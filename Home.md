@@ -10,7 +10,8 @@ Please visit [[our documentation website|https://powsybl.readthedocs.io/projects
 
 # Migration guides
 Please find below the latest migration guides
-  - [powsybl-optimizer 0.12.0](Migration-guide-v0.12.0) (next release)
+  - [powsybl-optimizer 0.19.1](Migration-guide-v0.19.1)
+  - [powsybl-optimizer 0.12.0](Migration-guide-v0.12.0)
 
 # Roadmap
 The roadmap on powsybl-optimizer is available [here](Roadmap)
